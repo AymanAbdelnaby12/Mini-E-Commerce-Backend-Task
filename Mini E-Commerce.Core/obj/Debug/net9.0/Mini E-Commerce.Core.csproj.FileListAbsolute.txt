@@ -1,0 +1,12 @@
+C:\Users\GRAPHICS\Desktop\New folder (3)\Mini E-Commerce.Api\Mini E-Commerce.Core\bin\Debug\net9.0\Mini E-Commerce.Core.deps.json
+C:\Users\GRAPHICS\Desktop\New folder (3)\Mini E-Commerce.Api\Mini E-Commerce.Core\bin\Debug\net9.0\Mini E-Commerce.Core.dll
+C:\Users\GRAPHICS\Desktop\New folder (3)\Mini E-Commerce.Api\Mini E-Commerce.Core\bin\Debug\net9.0\Mini E-Commerce.Core.pdb
+C:\Users\GRAPHICS\Desktop\New folder (3)\Mini E-Commerce.Api\Mini E-Commerce.Core\obj\Debug\net9.0\Mini E-Commerce.Core.csproj.AssemblyReference.cache
+C:\Users\GRAPHICS\Desktop\New folder (3)\Mini E-Commerce.Api\Mini E-Commerce.Core\obj\Debug\net9.0\Mini E-Commerce.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\GRAPHICS\Desktop\New folder (3)\Mini E-Commerce.Api\Mini E-Commerce.Core\obj\Debug\net9.0\Mini E-Commerce.Core.AssemblyInfoInputs.cache
+C:\Users\GRAPHICS\Desktop\New folder (3)\Mini E-Commerce.Api\Mini E-Commerce.Core\obj\Debug\net9.0\Mini E-Commerce.Core.AssemblyInfo.cs
+C:\Users\GRAPHICS\Desktop\New folder (3)\Mini E-Commerce.Api\Mini E-Commerce.Core\obj\Debug\net9.0\Mini E-Commerce.Core.csproj.CoreCompileInputs.cache
+C:\Users\GRAPHICS\Desktop\New folder (3)\Mini E-Commerce.Api\Mini E-Commerce.Core\obj\Debug\net9.0\Mini E-Commerce.Core.dll
+C:\Users\GRAPHICS\Desktop\New folder (3)\Mini E-Commerce.Api\Mini E-Commerce.Core\obj\Debug\net9.0\refint\Mini E-Commerce.Core.dll
+C:\Users\GRAPHICS\Desktop\New folder (3)\Mini E-Commerce.Api\Mini E-Commerce.Core\obj\Debug\net9.0\Mini E-Commerce.Core.pdb
+C:\Users\GRAPHICS\Desktop\New folder (3)\Mini E-Commerce.Api\Mini E-Commerce.Core\obj\Debug\net9.0\ref\Mini E-Commerce.Core.dll

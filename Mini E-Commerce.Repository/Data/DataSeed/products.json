@@ -1,0 +1,81 @@
+[
+  {
+    "Name": "Honey Cake",
+    "Description": "Suspendisse dui purus, scelerisque at, vulputate vitae, pretium mattis, nunc.",
+    "Price": 8,
+    "ImageUrl": "https://localhost:7034/images/products/hat-react1.png",
+    "CategoryId": 8
+  },
+  {
+    "Name": "Blueberry Cheesecake",
+    "Description": "Fusce posuere, magna sed pulvinar ultricies, purus lectus malesuada libero.",
+    "Price": 15,
+    "ImageUrl": "https://localhost:7034/images/products/hat-react2.png",
+    "CategoryId": 3
+  },
+  {
+    "Name": "Glazed Donuts",
+    "Description": "Nunc viverra imperdiet enim. Fusce est. Vivamus a tellus.",
+    "Price": 18,
+    "ImageUrl": "https://localhost:7034/images/products/hat-react1.png",
+    "CategoryId": 1
+  },
+  {
+    "Name": "Greek Salad",
+    "Description": "Pellentesque habitant morbi tristique senectus et netus.",
+    "Price": 15,
+    "ImageUrl": "https://localhost:7034/images/products/hat-react2.png",
+    "CategoryId": 2
+  }, 
+  
+  {
+    "Name": "Double Caramel Frappuccino",
+    "Description": "Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Maecenas porttitor congue massa.",
+    "Price": 200,
+    "ImageUrl": "https://localhost:7034/images/products/sb-ang1.png",
+    "CategoryId": 1
+  },
+  {
+    "Name": "White Chocolate Mocha Frappuccino",
+    "Description": "Nunc viverra imperdiet enim. Fusce est. Vivamus a tellus.",
+    "Price": 150,
+    "ImageUrl": "https://localhost:7034/images/products/sb-ang2.png",
+    "CategoryId": 2
+  },
+  {
+    "Name": "Iced Cafe Latte",
+    "Description": "Suspendisse dui purus, scelerisque at, vulputate vitae, pretium mattis, nunc.",
+    "Price": 180,
+    "ImageUrl": "https://localhost:7034/images/products/sb-core1.png",
+    "CategoryId": 3
+  },
+  {
+    "Name": "White Chocolate Mocha",
+    "Description": "Pellentesque habitant morbi tristique senectus et netus.",
+    "Price": 300,
+    "ImageUrl": "https://localhost:7034/images/products/sb-core2.png",
+    "CategoryId": 4
+  },
+  {
+    "Name": "Iced Caramel Macchiato",
+    "Description": "Lorem ipsum dolor sit amet, consectetuer adipiscing elit.",
+    "Price": 250,
+    "ImageUrl": "https://localhost:7034/images/products/sb-react1.png",
+    "CategoryId": 5
+  },
+  {
+    "Name": "Hot Caramel Macchiato",
+    "Description": "Aenean nec lorem. In porttitor. Donec laoreet nonummy augue.",
+    "Price": 120,
+    "ImageUrl": "https://localhost:7034/images/products/sb-ts1.png",
+    "CategoryId": 6
+  },
+  {
+    "Name": "Iced Matcha Latte",
+    "Description": "Fusce posuere, magna sed pulvinar ultricies, purus lectus malesuada libero.",
+    "Price": 10,
+    "ImageUrl": "https://localhost:7034/images/products/hat-core1.png",
+    "CategoryId": 7
+  }
+
+]

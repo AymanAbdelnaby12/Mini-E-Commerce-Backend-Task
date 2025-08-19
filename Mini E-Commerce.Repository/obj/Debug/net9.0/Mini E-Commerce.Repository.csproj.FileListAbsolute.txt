@@ -1,0 +1,15 @@
+C:\Users\GRAPHICS\Desktop\New folder (3)\Mini E-Commerce.Api\Mini E-Commerce.Repository\bin\Debug\net9.0\Mini E-Commerce.Repository.deps.json
+C:\Users\GRAPHICS\Desktop\New folder (3)\Mini E-Commerce.Api\Mini E-Commerce.Repository\bin\Debug\net9.0\Mini E-Commerce.Repository.dll
+C:\Users\GRAPHICS\Desktop\New folder (3)\Mini E-Commerce.Api\Mini E-Commerce.Repository\bin\Debug\net9.0\Mini E-Commerce.Repository.pdb
+C:\Users\GRAPHICS\Desktop\New folder (3)\Mini E-Commerce.Api\Mini E-Commerce.Repository\bin\Debug\net9.0\Mini E-Commerce.Core.dll
+C:\Users\GRAPHICS\Desktop\New folder (3)\Mini E-Commerce.Api\Mini E-Commerce.Repository\bin\Debug\net9.0\Mini E-Commerce.Core.pdb
+C:\Users\GRAPHICS\Desktop\New folder (3)\Mini E-Commerce.Api\Mini E-Commerce.Repository\obj\Debug\net9.0\Mini E-Commerce.Repository.csproj.AssemblyReference.cache
+C:\Users\GRAPHICS\Desktop\New folder (3)\Mini E-Commerce.Api\Mini E-Commerce.Repository\obj\Debug\net9.0\Mini E-Commerce.Repository.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\GRAPHICS\Desktop\New folder (3)\Mini E-Commerce.Api\Mini E-Commerce.Repository\obj\Debug\net9.0\Mini E-Commerce.Repository.AssemblyInfoInputs.cache
+C:\Users\GRAPHICS\Desktop\New folder (3)\Mini E-Commerce.Api\Mini E-Commerce.Repository\obj\Debug\net9.0\Mini E-Commerce.Repository.AssemblyInfo.cs
+C:\Users\GRAPHICS\Desktop\New folder (3)\Mini E-Commerce.Api\Mini E-Commerce.Repository\obj\Debug\net9.0\Mini E-Commerce.Repository.csproj.CoreCompileInputs.cache
+C:\Users\GRAPHICS\Desktop\New folder (3)\Mini E-Commerce.Api\Mini E-Commerce.Repository\obj\Debug\net9.0\Mini E-C.E8B26E48.Up2Date
+C:\Users\GRAPHICS\Desktop\New folder (3)\Mini E-Commerce.Api\Mini E-Commerce.Repository\obj\Debug\net9.0\Mini E-Commerce.Repository.dll
+C:\Users\GRAPHICS\Desktop\New folder (3)\Mini E-Commerce.Api\Mini E-Commerce.Repository\obj\Debug\net9.0\refint\Mini E-Commerce.Repository.dll
+C:\Users\GRAPHICS\Desktop\New folder (3)\Mini E-Commerce.Api\Mini E-Commerce.Repository\obj\Debug\net9.0\Mini E-Commerce.Repository.pdb
+C:\Users\GRAPHICS\Desktop\New folder (3)\Mini E-Commerce.Api\Mini E-Commerce.Repository\obj\Debug\net9.0\ref\Mini E-Commerce.Repository.dll

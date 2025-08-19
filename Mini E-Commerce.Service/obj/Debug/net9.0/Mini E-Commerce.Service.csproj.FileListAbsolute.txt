@@ -1,0 +1,17 @@
+C:\Users\GRAPHICS\Desktop\New folder (3)\Mini E-Commerce.Api\Mini E-Commerce.Service\bin\Debug\net9.0\Mini E-Commerce.Service.deps.json
+C:\Users\GRAPHICS\Desktop\New folder (3)\Mini E-Commerce.Api\Mini E-Commerce.Service\bin\Debug\net9.0\Mini E-Commerce.Service.dll
+C:\Users\GRAPHICS\Desktop\New folder (3)\Mini E-Commerce.Api\Mini E-Commerce.Service\bin\Debug\net9.0\Mini E-Commerce.Service.pdb
+C:\Users\GRAPHICS\Desktop\New folder (3)\Mini E-Commerce.Api\Mini E-Commerce.Service\bin\Debug\net9.0\Mini E-Commerce.Core.dll
+C:\Users\GRAPHICS\Desktop\New folder (3)\Mini E-Commerce.Api\Mini E-Commerce.Service\bin\Debug\net9.0\Mini E-Commerce.Repository.dll
+C:\Users\GRAPHICS\Desktop\New folder (3)\Mini E-Commerce.Api\Mini E-Commerce.Service\bin\Debug\net9.0\Mini E-Commerce.Core.pdb
+C:\Users\GRAPHICS\Desktop\New folder (3)\Mini E-Commerce.Api\Mini E-Commerce.Service\bin\Debug\net9.0\Mini E-Commerce.Repository.pdb
+C:\Users\GRAPHICS\Desktop\New folder (3)\Mini E-Commerce.Api\Mini E-Commerce.Service\obj\Debug\net9.0\Mini E-Commerce.Service.csproj.AssemblyReference.cache
+C:\Users\GRAPHICS\Desktop\New folder (3)\Mini E-Commerce.Api\Mini E-Commerce.Service\obj\Debug\net9.0\Mini E-Commerce.Service.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\GRAPHICS\Desktop\New folder (3)\Mini E-Commerce.Api\Mini E-Commerce.Service\obj\Debug\net9.0\Mini E-Commerce.Service.AssemblyInfoInputs.cache
+C:\Users\GRAPHICS\Desktop\New folder (3)\Mini E-Commerce.Api\Mini E-Commerce.Service\obj\Debug\net9.0\Mini E-Commerce.Service.AssemblyInfo.cs
+C:\Users\GRAPHICS\Desktop\New folder (3)\Mini E-Commerce.Api\Mini E-Commerce.Service\obj\Debug\net9.0\Mini E-Commerce.Service.csproj.CoreCompileInputs.cache
+C:\Users\GRAPHICS\Desktop\New folder (3)\Mini E-Commerce.Api\Mini E-Commerce.Service\obj\Debug\net9.0\Mini E-C.F6E67B31.Up2Date
+C:\Users\GRAPHICS\Desktop\New folder (3)\Mini E-Commerce.Api\Mini E-Commerce.Service\obj\Debug\net9.0\Mini E-Commerce.Service.dll
+C:\Users\GRAPHICS\Desktop\New folder (3)\Mini E-Commerce.Api\Mini E-Commerce.Service\obj\Debug\net9.0\refint\Mini E-Commerce.Service.dll
+C:\Users\GRAPHICS\Desktop\New folder (3)\Mini E-Commerce.Api\Mini E-Commerce.Service\obj\Debug\net9.0\Mini E-Commerce.Service.pdb
+C:\Users\GRAPHICS\Desktop\New folder (3)\Mini E-Commerce.Api\Mini E-Commerce.Service\obj\Debug\net9.0\ref\Mini E-Commerce.Service.dll
